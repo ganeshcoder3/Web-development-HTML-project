@@ -1,0 +1,61 @@
+<!DOCTYPE HTML>
+<HTML lan="en">
+    <head>
+        <title> User Credentials </title>   
+    </head>
+    <body>
+        <pre> 
+            <h1>        Hackathon Credentials</h1>
+        </pre>
+        <h4>Name: <input type="Name" placeholder=" Enter your name">
+        </h4>
+        <h4>Email: <input type="Password" placeholder="Enter your email">
+        </h4>
+        <h4>Phone Number: <input type="Number" placeholder=" Enter your number">
+        </h4>
+        <h4>Gender:</h4>
+        <input type="radio" value="Male" name="Gender">Male
+        <input type="radio" vlue="Female" name="Gender">Female
+        <h4>Institute:</h4>
+        <select name="college">
+            <option value="SRM University AP">SRM University AP</option>
+            <option value="VIT AP">VIT AP</option>
+            <option value="Amrita">Amrita</option>
+            <option value="Sibar">Sibar</option>
+            <option value="Vignan">Vignan</option>
+            <option value="KL Unviersity">KL Unviersity</option>
+        </select>
+        <h4>Course:</h4>
+        <select name="Course">
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="Civil">Civil</option>
+        </select>
+        <h4>Degree:</h4>
+        <select name="degree">
+            <option value="B.Tech">B.Tech</option>
+            <option value="B.Com">B.Com</option>
+            <option value="M.Tech">M.Tech</option>
+        </select>
+        <h4>Specialisation:</h4>
+        <select name="Spec">
+            <option value="AIML">AIML</option>
+            <option value="Cyber Security">Cyber Security</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Cloud Computing">Cloud Computing</option>
+            <option value="IT">IT</option>
+        </select>
+        <h4>Year of pass out:</h4>
+        <select name="pass out">
+            <option value="2026">2026</option>
+            <option value="2027">2027</option>
+            <option value="2028">2028</option>
+            <option value="2029">2029</option>
+            <option value="2030">2030</option>
+        </select>
+        <br>
+        <button type="submit">Submit</button>
+        
+    </body>
+</HTML>
